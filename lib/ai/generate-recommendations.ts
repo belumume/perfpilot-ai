@@ -109,7 +109,7 @@ Provide a concise summary of the performance issues and 3-5 specific, actionable
     model: openai("gpt-4o"),
     prompt,
     temperature: 0.3,
-    maxTokens: 1000,
+    maxOutputTokens: 1000,
   });
   
   // Parse the AI response
